@@ -1,0 +1,6 @@
+{
+  "name": "Nightstride",
+  "description": "A glowing neon 2D endless runner arcade game set in a futuristic cyber-city at night with double-jump physics, parallax skyline, particle effects, and Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
